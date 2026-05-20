@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 02 - Text Tags</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; background: #f5f5f5; }
+        .topic { background: white; padding: 20px; margin: 20px 0; border-radius: 10px; border-left: 5px solid #2196F3; }
+        .code-box { background: #1e1e1e; color: #d4d4d4; padding: 15px; border-radius: 5px; font-family: monospace; white-space: pre; margin: 10px 0; }
+        h1 { color: #333; } h2 { color: #2196F3; }
+        .output { background: #e8f5e9; padding: 15px; border-radius: 5px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Day 02 - Text Tags</h1>
+
+    <div class="topic">
+        <h2>1. Bold Text</h2>
+        <div class="code-box">&lt;b&gt;This is bold&lt;/b&gt;
+&lt;strong&gt;This is also bold (important)&lt;/strong&gt;</div>
+        <div class="output">
+            <b>This is bold</b><br>
+            <strong>This is also bold (important)</strong>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>2. Italic Text</h2>
+        <div class="code-box">&lt;i&gt;This is italic&lt;/i&gt;
+&lt;em&gt;This is also italic (emphasis)&lt;/em&gt;</div>
+        <div class="output">
+            <i>This is italic</i><br>
+            <em>This is also italic (emphasis)</em>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>3. Underline</h2>
+        <div class="code-box">&lt;u&gt;This is underlined&lt;/u&gt;</div>
+        <div class="output">
+            <u>This is underlined</u>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>4. Strikethrough</h2>
+        <div class="code-box">&lt;s&gt;This is strikethrough&lt;/s&gt;
+&lt;del&gt;This is deleted text&lt;/del&gt;</div>
+        <div class="output">
+            <s>This is strikethrough</s><br>
+            <del>This is deleted text</del>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>5. Line Break and Horizontal Rule</h2>
+        <div class="code-box">Line 1&lt;br&gt;
+Line 2&lt;br&gt;
+Line 3
+
+&lt;hr&gt;</div>
+        <div class="output">
+            Line 1<br>
+            Line 2<br>
+            Line 3
+            <hr>
+        </div>
+        <p><b>Note:</b> &lt;br&gt; and &lt;hr&gt; do not have closing tags.</p>
+    </div>
+
+    <div class="topic">
+        <h2>6. Superscript and Subscript</h2>
+        <div class="code-box">H&lt;sub&gt;2&lt;/sub&gt;O
+x&lt;sup&gt;2&lt;/sup&gt;</div>
+        <div class="output">
+            H<sub>2</sub>O<br>
+            x<sup>2</sup>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>7. Preformatted Text</h2>
+        <div class="code-box">&lt;pre&gt;
+This   text   has
+   spaces   and
+      formatting
+&lt;/pre&gt;</div>
+        <div class="output">
+<pre>
+This   text   has
+   spaces   and
+      formatting
+</pre>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>8. Blockquote</h2>
+        <div class="code-box">&lt;blockquote&gt;
+    This is a quote from someone famous.
+&lt;/blockquote&gt;</div>
+        <div class="output">
+            <blockquote>This is a quote from someone famous.</blockquote>
+        </div>
+    </div>
+</body>
+</html>

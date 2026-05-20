@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML &amp; CSS — 30 Day Course</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+    background: #f4f4f0;
+    color: #111;
+    min-height: 100vh;
+}
+
+/* HEADER */
+.site-header {
+    background: #fff;
+    border-bottom: 1px solid #e0e0dc;
+    padding: 40px 32px 36px;
+}
+.site-header h1 {
+    font-size: clamp(20px, 3.5vw, 28px);
+    font-weight: 700;
+    color: #111;
+    letter-spacing: -0.3px;
+    margin-bottom: 6px;
+}
+.site-header p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.6;
+    max-width: 500px;
+}
+.header-meta {
+    display: flex;
+    gap: 28px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+}
+.header-meta span {
+    font-size: 12px;
+    color: #999;
+    letter-spacing: 0.3px;
+}
+.header-meta span b {
+    display: block;
+    font-size: 18px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 1px;
+}
+
+/* MAIN */
+.main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 24px 64px;
+}
+
+/* WEEK */
+.week {
+    margin-bottom: 44px;
+}
+.week-heading {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1.5px solid #e0e0dc;
+}
+.week-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #aaa;
+}
+.week-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* DAY ROWS */
+.day-list {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.day-row {
+    display: grid;
+    grid-template-columns: 48px 1fr auto;
+    align-items: center;
+    gap: 14px;
+    padding: 11px 14px;
+    background: #fff;
+    border: 1px solid #e8e8e4;
+    border-radius: 6px;
+    transition: border-color 0.13s;
+}
+.day-row:hover {
+    border-color: #bbb;
+}
+.day-number {
+    font-size: 10px;
+    font-weight: 600;
+    color: #bbb;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+}
+.day-name {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #222;
+    text-decoration: none;
+}
+.day-links {
+    display: flex;
+    gap: 5px;
+    flex-shrink: 0;
+}
+.day-links a {
+    font-size: 11px;
+    font-weight: 500;
+    color: #444;
+    text-decoration: none;
+    padding: 3px 9px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fafaf8;
+    transition: background 0.1s, border-color 0.1s, color 0.1s;
+    white-space: nowrap;
+}
+.day-links a:hover {
+    background: #111;
+    border-color: #111;
+    color: #fff;
+}
+
+/* FOOTER */
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 11px;
+    color: #bbb;
+    border-top: 1px solid #e8e8e4;
+}
+
+@media (max-width: 540px) {
+    .site-header { padding: 28px 16px 24px; }
+    .main { padding: 28px 14px 48px; }
+    .day-row {
+        grid-template-columns: 36px 1fr;
+        gap: 8px;
+        padding: 10px 12px;
+    }
+    .day-links {
+        grid-column: 1 / -1;
+        margin-top: 4px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+    <h1>HTML &amp; CSS — 30 Day Course</h1>
+    <p>Structured lessons from HTML basics to CSS advanced, with practice files and project builds.</p>
+    <div class="header-meta">
+        <span><b>30</b>Days</span>
+        <span><b>6</b>Weeks</span>
+        <span><b>4</b>Projects</span>
+    </div>
+</header>
+
+<main class="main">
+
+    <section class="week">
+        <div class="week-heading">
+            <span class="week-label">Week 1</span>
+            <span class="week-title">HTML Basics</span>
+        </div>
+        <div class="day-list">
+            <div class="day-row">
+                <span class="day-number">Day 01</span>
+                <a class="day-name" href="day01_introduction/lesson.html">HTML Introduction</a>
+                <div class="day-links">
+                    <a href="day01_introduction/lesson.html">Lesson</a>
+                    <a href="day01_introduction/practice.html">Practice</a>
+                    <a href="day01_introduction/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 02</span>
+                <a class="day-name" href="day02_text_tags/lesson.html">Text Tags</a>
+                <div class="day-links">
+                    <a href="day02_text_tags/lesson.html">Lesson</a>
+                    <a href="day02_text_tags/practice.html">Practice</a>
+                    <a href="day02_text_tags/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 03</span>
+                <a class="day-name" href="day03_links_images/lesson.html">Links and Images</a>
+                <div class="day-links">
+                    <a href="day03_links_images/lesson.html">Lesson</a>
+                    <a href="day03_links_images/practice.html">Practice</a>
+                    <a href="day03_links_images/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 04</span>
+                <a class="day-name" href="day04_lists/lesson.html">Lists</a>
+                <div class="day-links">
+                    <a href="day04_lists/lesson.html">Lesson</a>
+                    <a href="day04_lists/practice.html">Practice</a>
+                    <a href="day04_lists/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 05</span>
+                <a class="day-name" href="day05_tables/lesson.html">Tables</a>
+                <div class="day-links">
+                    <a href="day05_tables/lesson.html">Lesson</a>
+                    <a href="day05_tables/practice.html">Practice</a>
+                    <a href="day05_tables/solution.html">Solution</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="week">
+        <div class="week-heading">
+            <span class="week-label">Week 2</span>
+            <span class="week-title">HTML Intermediate</span>
+        </div>
+        <div class="day-list">
+            <div class="day-row">
+                <span class="day-number">Day 06</span>
+                <a class="day-name" href="day06_forms_basics/lesson.html">Forms Basics</a>
+                <div class="day-links">
+                    <a href="day06_forms_basics/lesson.html">Lesson</a>
+                    <a href="day06_forms_basics/practice.html">Practice</a>
+                    <a href="day06_forms_basics/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 07</span>
+                <a class="day-name" href="day07_forms_advanced/lesson.html">Forms Advanced</a>
+                <div class="day-links">
+                    <a href="day07_forms_advanced/lesson.html">Lesson</a>
+                    <a href="day07_forms_advanced/practice.html">Practice</a>
+                    <a href="day07_forms_advanced/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 08</span>
+                <a class="day-name" href="day08_div_semantic/lesson.html">Div, Span and Semantic Tags</a>
+                <div class="day-links">
+                    <a href="day08_div_semantic/lesson.html">Lesson</a>
+                    <a href="day08_div_semantic/practice.html">Practice</a>
+                    <a href="day08_div_semantic/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 09</span>
+                <a class="day-name" href="day09_media/lesson.html">Audio, Video and Iframe</a>
+                <div class="day-links">
+                    <a href="day09_media/lesson.html">Lesson</a>
+                    <a href="day09_media/practice.html">Practice</a>
+                    <a href="day09_media/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 10</span>
+                <a class="day-name" href="day10_html_review/lesson.html">HTML Review</a>
+                <div class="day-links">
+                    <a href="day10_html_review/lesson.html">Lesson</a>
+                    <a href="day10_html_review/practice.html">Practice</a>
+                    <a href="day10_html_review/solution.html">Solution</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section class="week">
+        <div class="week-heading">
+            <span class="week-label">Week 3</span>
+            <span class="week-title">CSS Basics</span>
+        </div>
+        <div class="day-list">
+            <div class="day-row">
+                <span class="day-number">Day 11</span>
+                <a class="day-name" href="day11_css_intro/lesson.html">CSS Introduction</a>
+                <div class="day-links">
+                    <a href="day11_css_intro/lesson.html">Lesson</a>
+                    <a href="day11_css_intro/practice.html">Practice</a>
+                    <a href="day11_css_intro/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 12</span>
+                <a class="day-name" href="day12_colors_background/lesson.html">Colors and Background</a>
+                <div class="day-links">
+                    <a href="day12_colors_background/lesson.html">Lesson</a>
+                    <a href="day12_colors_background/practice.html">Practice</a>
+                    <a href="day12_colors_background/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 13</span>
+                <a class="day-name" href="day13_fonts_text/lesson.html">Fonts and Text</a>
+                <div class="day-links">
+                    <a href="day13_fonts_text/lesson.html">Lesson</a>
+                    <a href="day13_fonts_text/practice.html">Practice</a>
+                    <a href="day13_fonts_text/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 14</span>
+                <a class="day-name" href="day14_box_model/lesson.html">Box Model</a>
+                <div class="day-links">
+                    <a href="day14_box_model/lesson.html">Lesson</a>
+                    <a href="day14_box_model/practice.html">Practice</a>
+                    <a href="day14_box_model/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 15</span>
+                <a class="day-name" href="day15_display/lesson.html">Display Property</a>
+                <div class="day-links">
+                    <a href="day15_display/lesson.html">Lesson</a>
+                    <a href="day15_display/practice.html">Practice</a>
+                    <a href="day15_display/solution.html">Solution</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="week">
+        <div class="week-heading">
+            <span class="week-label">Week 4</span>
+            <span class="week-title">CSS Intermediate</span>
+        </div>
+        <div class="day-list">
+            <div class="day-row">
+                <span class="day-number">Day 16</span>
+                <a class="day-name" href="day16_flexbox_basics/lesson.html">Flexbox Basics</a>
+                <div class="day-links">
+                    <a href="day16_flexbox_basics/lesson.html">Lesson</a>
+                    <a href="day16_flexbox_basics/practice.html">Practice</a>
+                    <a href="day16_flexbox_basics/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 17</span>
+                <a class="day-name" href="day17_flexbox_layout/lesson.html">Flexbox Layout</a>
+                <div class="day-links">
+                    <a href="day17_flexbox_layout/lesson.html">Lesson</a>
+                    <a href="day17_flexbox_layout/practice.html">Practice</a>
+                    <a href="day17_flexbox_layout/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 18</span>
+                <a class="day-name" href="day18_css_grid/lesson.html">CSS Grid</a>
+                <div class="day-links">
+                    <a href="day18_css_grid/lesson.html">Lesson</a>
+                    <a href="day18_css_grid/practice.html">Practice</a>
+                    <a href="day18_css_grid/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 19</span>
+                <a class="day-name" href="day19_positioning/lesson.html">CSS Positioning</a>
+                <div class="day-links">
+                    <a href="day19_positioning/lesson.html">Lesson</a>
+                    <a href="day19_positioning/practice.html">Practice</a>
+                    <a href="day19_positioning/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 20</span>
+                <a class="day-name" href="day20_float_overflow/lesson.html">Float and Overflow</a>
+                <div class="day-links">
+                    <a href="day20_float_overflow/lesson.html">Lesson</a>
+                    <a href="day20_float_overflow/practice.html">Practice</a>
+                    <a href="day20_float_overflow/solution.html">Solution</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="week">
+        <div class="week-heading">
+            <span class="week-label">Week 5</span>
+            <span class="week-title">CSS Advanced</span>
+        </div>
+        <div class="day-list">
+            <div class="day-row">
+                <span class="day-number">Day 21</span>
+                <a class="day-name" href="day21_pseudo/lesson.html">Pseudo Classes and Elements</a>
+                <div class="day-links">
+                    <a href="day21_pseudo/lesson.html">Lesson</a>
+                    <a href="day21_pseudo/practice.html">Practice</a>
+                    <a href="day21_pseudo/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 22</span>
+                <a class="day-name" href="day22_transitions_animations/lesson.html">Transitions and Animations</a>
+                <div class="day-links">
+                    <a href="day22_transitions_animations/lesson.html">Lesson</a>
+                    <a href="day22_transitions_animations/practice.html">Practice</a>
+                    <a href="day22_transitions_animations/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 23</span>
+                <a class="day-name" href="day23_responsive/lesson.html">Responsive Design</a>
+                <div class="day-links">
+                    <a href="day23_responsive/lesson.html">Lesson</a>
+                    <a href="day23_responsive/practice.html">Practice</a>
+                    <a href="day23_responsive/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 24</span>
+                <a class="day-name" href="day24_css_variables/lesson.html">CSS Variables</a>
+                <div class="day-links">
+                    <a href="day24_css_variables/lesson.html">Lesson</a>
+                    <a href="day24_css_variables/practice.html">Practice</a>
+                    <a href="day24_css_variables/solution.html">Solution</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 25</span>
+                <a class="day-name" href="day25_shadows_gradients/lesson.html">Shadows, Gradients and Rounded Corners</a>
+                <div class="day-links">
+                    <a href="day25_shadows_gradients/lesson.html">Lesson</a>
+                    <a href="day25_shadows_gradients/practice.html">Practice</a>
+                    <a href="day25_shadows_gradients/solution.html">Solution</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="week">
+        <div class="week-heading">
+            <span class="week-label">Week 6</span>
+            <span class="week-title">Projects</span>
+        </div>
+        <div class="day-list">
+            <div class="day-row">
+                <span class="day-number">Day 26</span>
+                <a class="day-name" href="day26_project_profile/index.html">Project 1 — Personal Profile Page</a>
+                <div class="day-links">
+                    <a href="day26_project_profile/index.html">Open</a>
+                    <a href="day26_project_profile/instructions.html">Instructions</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 27</span>
+                <a class="day-name" href="day27_project_restaurant/index.html">Project 2 — Restaurant Menu Page</a>
+                <div class="day-links">
+                    <a href="day27_project_restaurant/index.html">Open</a>
+                    <a href="day27_project_restaurant/instructions.html">Instructions</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 28</span>
+                <a class="day-name" href="day28_project_landing/index.html">Project 3 — Landing Page</a>
+                <div class="day-links">
+                    <a href="day28_project_landing/index.html">Open</a>
+                    <a href="day28_project_landing/instructions.html">Instructions</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 29</span>
+                <a class="day-name" href="day29_project_portfolio/index.html">Project 4 — Portfolio Website</a>
+                <div class="day-links">
+                    <a href="day29_project_portfolio/index.html">Open</a>
+                    <a href="day29_project_portfolio/instructions.html">Instructions</a>
+                </div>
+            </div>
+            <div class="day-row">
+                <span class="day-number">Day 30</span>
+                <a class="day-name" href="day30_review_hosting/index.html">Review + GitHub Pages Hosting</a>
+                <div class="day-links">
+                    <a href="day30_review_hosting/index.html">Open</a>
+                    <a href="day30_review_hosting/instructions.html">Instructions</a>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+</main>
+
+<footer class="site-footer">
+    HTML &amp; CSS — 30 Day Course
+</footer>
+
+</body>
+</html>

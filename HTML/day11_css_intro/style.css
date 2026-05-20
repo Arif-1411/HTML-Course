@@ -1,0 +1,26 @@
+/* External CSS file */
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.highlight {
+    color: red;
+    font-weight: bold;
+}
+
+#special {
+    background-color: yellow;
+    padding: 10px;
+}

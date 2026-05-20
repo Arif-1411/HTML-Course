@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 09 - Audio, Video, Iframe</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; background: #f5f5f5; }
+        .topic { background: white; padding: 20px; margin: 20px 0; border-radius: 10px; border-left: 5px solid #FF5722; }
+        .code-box { background: #1e1e1e; color: #d4d4d4; padding: 15px; border-radius: 5px; font-family: monospace; white-space: pre; margin: 10px 0; }
+        h1 { color: #333; } h2 { color: #FF5722; }
+        .output { background: #e8f5e9; padding: 15px; border-radius: 5px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Day 09 - Audio, Video, Iframe</h1>
+
+    <div class="topic">
+        <h2>1. Video Tag</h2>
+        <div class="code-box">&lt;video width="400" controls&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+    Your browser does not support video.
+&lt;/video&gt;</div>
+        <p><b>controls</b> - shows play, pause, volume</p>
+        <p><b>autoplay</b> - starts automatically</p>
+        <p><b>muted</b> - starts muted</p>
+        <p><b>loop</b> - repeats</p>
+    </div>
+
+    <div class="topic">
+        <h2>2. Audio Tag</h2>
+        <div class="code-box">&lt;audio controls&gt;
+    &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+    Your browser does not support audio.
+&lt;/audio&gt;</div>
+    </div>
+
+    <div class="topic">
+        <h2>3. YouTube Video using Iframe</h2>
+        <div class="code-box">&lt;iframe 
+    width="560" 
+    height="315" 
+    src="https://www.youtube.com/embed/VIDEO_ID"
+    frameborder="0"
+    allowfullscreen&gt;
+&lt;/iframe&gt;</div>
+        <p>Go to YouTube video → Share → Embed → Copy the code</p>
+    </div>
+
+    <div class="topic">
+        <h2>4. Iframe for Websites</h2>
+        <div class="code-box">&lt;iframe 
+    src="https://www.wikipedia.org" 
+    width="100%" 
+    height="400"&gt;
+&lt;/iframe&gt;</div>
+    </div>
+
+    <div class="topic">
+        <h2>5. Google Maps Iframe</h2>
+        <p>Go to Google Maps → Share → Embed a map → Copy HTML</p>
+        <div class="code-box">&lt;iframe 
+    src="https://maps.google.com/maps?q=kochi&output=embed" 
+    width="100%" 
+    height="300"&gt;
+&lt;/iframe&gt;</div>
+    </div>
+</body>
+</html>

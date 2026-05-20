@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 05 - Tables</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; background: #f5f5f5; }
+        .topic { background: white; padding: 20px; margin: 20px 0; border-radius: 10px; border-left: 5px solid #E91E63; }
+        .code-box { background: #1e1e1e; color: #d4d4d4; padding: 15px; border-radius: 5px; font-family: monospace; white-space: pre; margin: 10px 0; }
+        h1 { color: #333; } h2 { color: #E91E63; }
+        .output { background: #e8f5e9; padding: 15px; border-radius: 5px; margin: 10px 0; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #333; padding: 10px; text-align: left; }
+        th { background: #333; color: white; }
+    </style>
+</head>
+<body>
+    <h1>Day 05 - Tables</h1>
+
+    <div class="topic">
+        <h2>1. Basic Table</h2>
+        <div class="code-box">&lt;table border="1"&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Name&lt;/th&gt;
+        &lt;th&gt;Age&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Arun&lt;/td&gt;
+        &lt;td&gt;20&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Binu&lt;/td&gt;
+        &lt;td&gt;22&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</div>
+        <p><b>tr</b> = table row</p>
+        <p><b>th</b> = table header</p>
+        <p><b>td</b> = table data</p>
+        <div class="output">
+            <table>
+                <tr><th>Name</th><th>Age</th></tr>
+                <tr><td>Arun</td><td>20</td></tr>
+                <tr><td>Binu</td><td>22</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>2. Table with More Columns</h2>
+        <div class="output">
+            <table>
+                <tr><th>Name</th><th>Age</th><th>City</th><th>Mark</th></tr>
+                <tr><td>Arun</td><td>20</td><td>Kochi</td><td>85</td></tr>
+                <tr><td>Binu</td><td>22</td><td>Thrissur</td><td>90</td></tr>
+                <tr><td>Cijo</td><td>21</td><td>Calicut</td><td>78</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>3. Colspan and Rowspan</h2>
+        <p><b>colspan</b> = merge columns</p>
+        <p><b>rowspan</b> = merge rows</p>
+        <div class="code-box">&lt;table border="1"&gt;
+    &lt;tr&gt;
+        &lt;th colspan="2"&gt;Student Info&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Name&lt;/td&gt;
+        &lt;td&gt;Arun&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</div>
+        <div class="output">
+            <table>
+                <tr><th colspan="2">Student Info</th></tr>
+                <tr><td>Name</td><td>Arun</td></tr>
+                <tr><td>Age</td><td>20</td></tr>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

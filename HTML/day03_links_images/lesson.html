@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 03 - Links and Images</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; background: #f5f5f5; }
+        .topic { background: white; padding: 20px; margin: 20px 0; border-radius: 10px; border-left: 5px solid #FF9800; }
+        .code-box { background: #1e1e1e; color: #d4d4d4; padding: 15px; border-radius: 5px; font-family: monospace; white-space: pre; margin: 10px 0; }
+        h1 { color: #333; } h2 { color: #FF9800; }
+        .output { background: #e8f5e9; padding: 15px; border-radius: 5px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Day 03 - Links and Images</h1>
+
+    <div class="topic">
+        <h2>1. Links (Anchor Tag)</h2>
+        <p>Links are created using the &lt;a&gt; tag.</p>
+        <div class="code-box">&lt;a href="https://www.google.com"&gt;Go to Google&lt;/a&gt;</div>
+        <div class="output">
+            <a href="https://www.google.com">Go to Google</a>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>2. Open Link in New Tab</h2>
+        <div class="code-box">&lt;a href="https://www.google.com" target="_blank"&gt;Google (New Tab)&lt;/a&gt;</div>
+        <div class="output">
+            <a href="https://www.google.com" target="_blank">Google (New Tab)</a>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>3. Link to Another Page</h2>
+        <div class="code-box">&lt;a href="practice.html"&gt;Go to Practice Page&lt;/a&gt;</div>
+        <div class="output">
+            <a href="practice.html">Go to Practice Page</a>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>4. Images</h2>
+        <p>Images use the &lt;img&gt; tag. No closing tag needed.</p>
+        <div class="code-box">&lt;img src="image.jpg" alt="Description"&gt;</div>
+        <p><b>src</b> = path to image</p>
+        <p><b>alt</b> = text shown if image cannot load</p>
+    </div>
+
+    <div class="topic">
+        <h2>5. Image from Internet</h2>
+        <div class="code-box">&lt;img src="https://via.placeholder.com/300x200" alt="Sample Image"&gt;</div>
+        <div class="output">
+            <img src="https://via.placeholder.com/300x200" alt="Sample Image">
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>6. Image Size</h2>
+        <div class="code-box">&lt;img src="https://via.placeholder.com/300x200" alt="Image" width="200" height="150"&gt;</div>
+        <div class="output">
+            <img src="https://via.placeholder.com/300x200" alt="Image" width="200" height="150">
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>7. Image as Link</h2>
+        <div class="code-box">&lt;a href="https://www.google.com"&gt;
+    &lt;img src="https://via.placeholder.com/150x50" alt="Click me"&gt;
+&lt;/a&gt;</div>
+        <div class="output">
+            <a href="https://www.google.com">
+                <img src="https://via.placeholder.com/150x50" alt="Click me">
+            </a>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>8. Email and Phone Links</h2>
+        <div class="code-box">&lt;a href="mailto:arun@email.com"&gt;Send Email&lt;/a&gt;
+&lt;a href="tel:+919876543210"&gt;Call Us&lt;/a&gt;</div>
+        <div class="output">
+            <a href="mailto:arun@email.com">Send Email</a><br>
+            <a href="tel:+919876543210">Call Us</a>
+        </div>
+    </div>
+</body>
+</html>

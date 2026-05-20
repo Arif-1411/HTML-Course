@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 08 - Div, Span, Semantic Tags</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; background: #f5f5f5; }
+        .topic { background: white; padding: 20px; margin: 20px 0; border-radius: 10px; border-left: 5px solid #607D8B; }
+        .code-box { background: #1e1e1e; color: #d4d4d4; padding: 15px; border-radius: 5px; font-family: monospace; white-space: pre; margin: 10px 0; }
+        h1 { color: #333; } h2 { color: #607D8B; }
+        .output { background: #e8f5e9; padding: 15px; border-radius: 5px; margin: 10px 0; }
+        .box { border: 2px solid #333; padding: 15px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Day 08 - Div, Span, Semantic Tags</h1>
+
+    <div class="topic">
+        <h2>1. div Tag</h2>
+        <p>div is a container that groups other elements together.</p>
+        <p>div is a <b>block</b> element - takes full width.</p>
+        <div class="code-box">&lt;div&gt;
+    &lt;h2&gt;Section Title&lt;/h2&gt;
+    &lt;p&gt;Some content here&lt;/p&gt;
+&lt;/div&gt;</div>
+        <div class="output">
+            <div class="box">
+                <h3>Section Title</h3>
+                <p>Some content here</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>2. span Tag</h2>
+        <p>span is used for small pieces of text inside a line.</p>
+        <p>span is an <b>inline</b> element - does not break line.</p>
+        <div class="code-box">&lt;p&gt;My name is &lt;span style="color: red;"&gt;Arun&lt;/span&gt;&lt;/p&gt;</div>
+        <div class="output">
+            <p>My name is <span style="color: red;">Arun</span></p>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>3. Semantic Tags</h2>
+        <p>Semantic tags clearly describe their purpose.</p>
+        <div class="code-box">&lt;header&gt;  - Top section of page
+&lt;nav&gt;     - Navigation links
+&lt;main&gt;    - Main content
+&lt;section&gt; - A section of content
+&lt;article&gt; - Independent content
+&lt;aside&gt;   - Side content
+&lt;footer&gt;  - Bottom section of page</div>
+    </div>
+
+    <div class="topic">
+        <h2>4. Semantic Layout Example</h2>
+        <div class="code-box">&lt;header&gt;
+    &lt;h1&gt;My Website&lt;/h1&gt;
+    &lt;nav&gt;
+        &lt;a href="#"&gt;Home&lt;/a&gt;
+        &lt;a href="#"&gt;About&lt;/a&gt;
+        &lt;a href="#"&gt;Contact&lt;/a&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;section&gt;
+        &lt;h2&gt;About Us&lt;/h2&gt;
+        &lt;p&gt;We are a web company.&lt;/p&gt;
+    &lt;/section&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;Copyright 2025&lt;/p&gt;
+&lt;/footer&gt;</div>
+    </div>
+</body>
+</html>

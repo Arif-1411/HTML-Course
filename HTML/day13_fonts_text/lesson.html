@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 13 - Fonts and Text</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Poppins&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; background: #f5f5f5; }
+        .topic { background: white; padding: 20px; margin: 20px 0; border-radius: 10px; border-left: 5px solid #009688; }
+        .code-box { background: #1e1e1e; color: #d4d4d4; padding: 15px; border-radius: 5px; font-family: monospace; white-space: pre; margin: 10px 0; }
+        h1 { color: #333; } h2 { color: #009688; }
+        .output { background: #e8f5e9; padding: 15px; border-radius: 5px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Day 13 - Fonts and Text Styling</h1>
+
+    <div class="topic">
+        <h2>1. Font Family</h2>
+        <div class="code-box">font-family: Arial, sans-serif;
+font-family: 'Times New Roman', serif;
+font-family: 'Courier New', monospace;</div>
+        <div class="output">
+            <p style="font-family: Arial;">Arial Font</p>
+            <p style="font-family: 'Times New Roman';">Times New Roman Font</p>
+            <p style="font-family: 'Courier New';">Courier New Font</p>
+            <p style="font-family: 'Poppins';">Poppins (Google Font)</p>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>2. Font Size</h2>
+        <div class="code-box">font-size: 16px;
+font-size: 1.5em;
+font-size: 2rem;</div>
+        <div class="output">
+            <p style="font-size: 12px;">12px Text</p>
+            <p style="font-size: 16px;">16px Text</p>
+            <p style="font-size: 24px;">24px Text</p>
+            <p style="font-size: 36px;">36px Text</p>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>3. Font Weight</h2>
+        <div class="code-box">font-weight: normal;   /* 400 */
+font-weight: bold;     /* 700 */
+font-weight: 100 to 900;</div>
+        <div class="output">
+            <p style="font-weight: 100;">Weight 100</p>
+            <p style="font-weight: 400;">Weight 400 (Normal)</p>
+            <p style="font-weight: 700;">Weight 700 (Bold)</p>
+            <p style="font-weight: 900;">Weight 900</p>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>4. Text Alignment</h2>
+        <div class="code-box">text-align: left;
+text-align: center;
+text-align: right;
+text-align: justify;</div>
+        <div class="output">
+            <p style="text-align: left; background: #eee; padding: 10px;">Left Aligned</p>
+            <p style="text-align: center; background: #eee; padding: 10px;">Center Aligned</p>
+            <p style="text-align: right; background: #eee; padding: 10px;">Right Aligned</p>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>5. Text Decoration</h2>
+        <div class="code-box">text-decoration: none;
+text-decoration: underline;
+text-decoration: line-through;
+text-decoration: overline;</div>
+        <div class="output">
+            <p style="text-decoration: underline;">Underline</p>
+            <p style="text-decoration: line-through;">Line Through</p>
+            <p style="text-decoration: overline;">Overline</p>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>6. Text Transform</h2>
+        <div class="code-box">text-transform: uppercase;
+text-transform: lowercase;
+text-transform: capitalize;</div>
+        <div class="output">
+            <p style="text-transform: uppercase;">this is uppercase</p>
+            <p style="text-transform: lowercase;">THIS IS LOWERCASE</p>
+            <p style="text-transform: capitalize;">this is capitalized</p>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>7. Line Height and Letter Spacing</h2>
+        <div class="code-box">line-height: 1.6;
+letter-spacing: 2px;
+word-spacing: 5px;</div>
+        <div class="output">
+            <p style="letter-spacing: 5px;">Letter Spacing 5px</p>
+            <p style="word-spacing: 20px;">Word Spacing 20px between words</p>
+            <p style="line-height: 2;">This paragraph has a line height of 2. This means more space between lines. This is easier to read for long paragraphs.</p>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>8. Google Fonts</h2>
+        <div class="code-box">/* In head section */
+&lt;link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet"&gt;
+
+/* In CSS */
+font-family: 'Poppins', sans-serif;</div>
+        <div class="output">
+            <p style="font-family: 'Poppins';">This uses Poppins Google Font</p>
+            <p style="font-family: 'Roboto';">This uses Roboto Google Font</p>
+        </div>
+    </div>
+</body>
+</html>

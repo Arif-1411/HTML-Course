@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 12 - Colors and Background</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; background: #f5f5f5; }
+        .topic { background: white; padding: 20px; margin: 20px 0; border-radius: 10px; border-left: 5px solid #E91E63; }
+        .code-box { background: #1e1e1e; color: #d4d4d4; padding: 15px; border-radius: 5px; font-family: monospace; white-space: pre; margin: 10px 0; }
+        h1 { color: #333; } h2 { color: #E91E63; }
+        .output { background: #e8f5e9; padding: 15px; border-radius: 5px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Day 12 - Colors and Background</h1>
+
+    <div class="topic">
+        <h2>1. Text Color</h2>
+        <div class="code-box">color: red;
+color: #FF5733;
+color: rgb(100, 200, 50);
+color: rgba(100, 200, 50, 0.5);  /* with opacity */</div>
+        <div class="output">
+            <p style="color: red;">Red Text</p>
+            <p style="color: #FF5733;">Custom Hex Color</p>
+            <p style="color: rgb(100, 200, 50);">RGB Color</p>
+            <p style="color: rgba(100, 200, 50, 0.5);">RGBA with opacity</p>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>2. Background Color</h2>
+        <div class="code-box">background-color: #f0f0f0;
+background-color: lightblue;
+background-color: rgba(0, 0, 0, 0.1);</div>
+        <div class="output">
+            <div style="background-color: lightblue; padding: 15px; margin: 5px 0;">Light Blue Background</div>
+            <div style="background-color: #FFD700; padding: 15px; margin: 5px 0;">Gold Background</div>
+            <div style="background-color: #333; color: white; padding: 15px; margin: 5px 0;">Dark Background</div>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>3. Background Image</h2>
+        <div class="code-box">background-image: url('image.jpg');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;</div>
+    </div>
+
+    <div class="topic">
+        <h2>4. Gradient Background</h2>
+        <div class="code-box">background: linear-gradient(to right, red, blue);
+background: linear-gradient(to bottom, #ff7e5f, #feb47b);</div>
+        <div class="output">
+            <div style="background: linear-gradient(to right, red, blue); padding: 20px; color: white;">Left to Right Gradient</div>
+            <br>
+            <div style="background: linear-gradient(to bottom, #ff7e5f, #feb47b); padding: 20px; color: white;">Top to Bottom Gradient</div>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>5. Opacity</h2>
+        <div class="code-box">opacity: 1;    /* fully visible */
+opacity: 0.5;  /* half transparent */
+opacity: 0;    /* invisible */</div>
+        <div class="output">
+            <p style="background: blue; color: white; padding: 10px; opacity: 1;">Opacity 1</p>
+            <p style="background: blue; color: white; padding: 10px; opacity: 0.7;">Opacity 0.7</p>
+            <p style="background: blue; color: white; padding: 10px; opacity: 0.3;">Opacity 0.3</p>
+        </div>
+    </div>
+</body>
+</html>

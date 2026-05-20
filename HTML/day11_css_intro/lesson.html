@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 11 - CSS Introduction</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; background: #f5f5f5; }
+        .topic { background: white; padding: 20px; margin: 20px 0; border-radius: 10px; border-left: 5px solid #673AB7; }
+        .code-box { background: #1e1e1e; color: #d4d4d4; padding: 15px; border-radius: 5px; font-family: monospace; white-space: pre; margin: 10px 0; }
+        h1 { color: #333; } h2 { color: #673AB7; }
+        .output { background: #e8f5e9; padding: 15px; border-radius: 5px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Day 11 - CSS Introduction</h1>
+
+    <div class="topic">
+        <h2>1. What is CSS?</h2>
+        <p>CSS = Cascading Style Sheets</p>
+        <p>CSS is used to style and design HTML pages.</p>
+        <p>HTML = Structure, CSS = Design</p>
+    </div>
+
+    <div class="topic">
+        <h2>2. Three Ways to Add CSS</h2>
+        <h3>a) Inline CSS</h3>
+        <div class="code-box">&lt;p style="color: red;"&gt;Red Text&lt;/p&gt;</div>
+
+        <h3>b) Internal CSS</h3>
+        <div class="code-box">&lt;head&gt;
+    &lt;style&gt;
+        p { color: blue; }
+    &lt;/style&gt;
+&lt;/head&gt;</div>
+
+        <h3>c) External CSS (Best Way)</h3>
+        <div class="code-box">&lt;head&gt;
+    &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;</div>
+    </div>
+
+    <div class="topic">
+        <h2>3. CSS Syntax</h2>
+        <div class="code-box">selector {
+    property: value;
+}
+
+h1 {
+    color: red;
+    font-size: 30px;
+}</div>
+    </div>
+
+    <div class="topic">
+        <h2>4. CSS Selectors</h2>
+        <div class="code-box">/* Element Selector */
+p { color: blue; }
+
+/* Class Selector */
+.my-class { color: green; }
+
+/* ID Selector */
+#my-id { color: red; }
+
+/* Universal Selector */
+* { margin: 0; }</div>
+    </div>
+
+    <div class="topic">
+        <h2>5. Colors</h2>
+        <div class="code-box">color: red;              /* Name */
+color: #FF0000;          /* Hex */
+color: rgb(255, 0, 0);   /* RGB */</div>
+        <div class="output">
+            <p style="color: red;">Red Text (name)</p>
+            <p style="color: #0000FF;">Blue Text (hex)</p>
+            <p style="color: rgb(0, 128, 0);">Green Text (rgb)</p>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>6. Background</h2>
+        <div class="code-box">background-color: yellow;
+background-color: #f0f0f0;
+background-color: rgb(200, 200, 200);</div>
+        <div class="output">
+            <p style="background-color: yellow; padding: 10px;">Yellow Background</p>
+            <p style="background-color: #87CEEB; padding: 10px;">Blue Background</p>
+        </div>
+    </div>
+</body>
+</html>

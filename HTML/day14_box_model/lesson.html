@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 14 - Box Model</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; background: #f5f5f5; }
+        .topic { background: white; padding: 20px; margin: 20px 0; border-radius: 10px; border-left: 5px solid #3F51B5; }
+        .code-box { background: #1e1e1e; color: #d4d4d4; padding: 15px; border-radius: 5px; font-family: monospace; white-space: pre; margin: 10px 0; }
+        h1 { color: #333; } h2 { color: #3F51B5; }
+        .output { background: #e8f5e9; padding: 15px; border-radius: 5px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Day 14 - CSS Box Model</h1>
+
+    <div class="topic">
+        <h2>1. What is Box Model?</h2>
+        <p>Every HTML element is a box with:</p>
+        <p><b>Content</b> → actual content</p>
+        <p><b>Padding</b> → space inside the border</p>
+        <p><b>Border</b>  → the border line</p>
+        <p><b>Margin</b>  → space outside the border</p>
+    </div>
+
+    <div class="topic">
+        <h2>2. Margin</h2>
+        <div class="code-box">margin: 20px;              /* all sides */
+margin: 10px 20px;         /* top-bottom  left-right */
+margin: 10px 20px 30px 40px; /* top right bottom left */
+margin-top: 10px;
+margin-right: 20px;
+margin-bottom: 30px;
+margin-left: 40px;</div>
+        <div class="output">
+            <div style="background: lightblue; margin: 20px; padding: 10px;">Margin 20px all sides</div>
+            <div style="background: lightgreen; margin: 40px 10px; padding: 10px;">Margin 40px top-bottom, 10px left-right</div>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>3. Padding</h2>
+        <div class="code-box">padding: 20px;
+padding: 10px 20px;
+padding-top: 10px;</div>
+        <div class="output">
+            <div style="background: lightblue; padding: 10px; border: 1px solid #333;">Padding 10px</div>
+            <br>
+            <div style="background: lightblue; padding: 40px; border: 1px solid #333;">Padding 40px</div>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>4. Border</h2>
+        <div class="code-box">border: 1px solid black;
+border: 2px dashed red;
+border: 3px dotted blue;
+border-radius: 10px;      /* rounded corners */</div>
+        <div class="output">
+            <div style="border: 2px solid black; padding: 10px; margin: 5px 0;">Solid Border</div>
+            <div style="border: 2px dashed red; padding: 10px; margin: 5px 0;">Dashed Border</div>
+            <div style="border: 2px dotted blue; padding: 10px; margin: 5px 0;">Dotted Border</div>
+            <div style="border: 2px solid green; border-radius: 10px; padding: 10px; margin: 5px 0;">Rounded Border</div>
+            <div style="border: 2px solid purple; border-radius: 50px; padding: 10px; margin: 5px 0; text-align: center; width: 100px; height: 100px; line-height: 100px;">Circle</div>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>5. Width and Height</h2>
+        <div class="code-box">width: 300px;
+height: 200px;
+width: 50%;
+max-width: 600px;</div>
+        <div class="output">
+            <div style="width: 200px; height: 100px; background: lightblue; border: 1px solid #333; padding: 10px;">200px x 100px</div>
+            <br>
+            <div style="width: 50%; background: lightgreen; border: 1px solid #333; padding: 10px;">50% width</div>
+        </div>
+    </div>
+
+    <div class="topic">
+        <h2>6. box-sizing</h2>
+        <div class="code-box">box-sizing: border-box;
+/* Makes width include padding and border */</div>
+    </div>
+</body>
+</html>
